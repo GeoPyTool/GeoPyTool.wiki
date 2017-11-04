@@ -18,7 +18,7 @@
 
 [官方 BBS](http://bbs.geopython.com/)
 
-[功能列表](https://github.com/chinageology/GeoPython/wiki/%E5%8A%9F%E8%83%BD%E5%88%97%E8%A1%A8)。
+[功能列表](https://github.com/chinageology/GeoPython/wiki/%E5%8A%9F%E8%83%BD%E5%88%97%E8%A1%A8)
 
 [下载链接](https://github.com/chinageology/GeoPython/wiki/Download)
 

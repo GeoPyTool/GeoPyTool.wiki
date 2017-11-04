@@ -6,6 +6,8 @@
 
 [Official BBS](http://bbs.geopython.com/)
 
+[Download](https://github.com/chinageology/GeoPython/wiki/Download)
+
 [Milestones](https://github.com/chinageology/GeoPython/blob/master/MileStones_EN.md)
 
 [Functions](https://github.com/chinageology/GeoPython/blob/master/Functions_EN.md)
@@ -16,6 +18,8 @@
 #GeoPython, 用于地质学日常研究的一站式跨平台解决方案
 
 [官方 BBS](http://bbs.geopython.com/)
+
+[下载链接](https://github.com/chinageology/GeoPython/wiki/Download)
 
 [开发记录](https://github.com/chinageology/GeoPython/blob/master/MileStones_CN.md)
 

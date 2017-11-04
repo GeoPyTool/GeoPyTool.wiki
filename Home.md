@@ -21,5 +21,7 @@ Category: Python
 
 [开发记录](https://github.com/chinageology/GeoPython/blob/master/MileStones_CN.md)
 
+[功能列表](https://github.com/chinageology/GeoPython/wiki/%E5%8A%9F%E8%83%BD%E5%88%97%E8%A1%A8)
+
 [安装指南](https://github.com/chinageology/GeoPython/blob/master/Installation_CN.md)
 

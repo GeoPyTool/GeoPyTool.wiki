@@ -6,24 +6,22 @@
 
 [Official BBS](http://bbs.geopython.com/)
 
+[Functions](https://github.com/chinageology/GeoPython/wiki/Functions)
+
 [Download](https://github.com/chinageology/GeoPython/wiki/Download)
 
-[Milestones](https://github.com/chinageology/GeoPython/blob/master/MileStones_EN.md)
+[Milestones](https://github.com/chinageology/GeoPython/wiki/Milestones)
 
-[Functions](https://github.com/chinageology/GeoPython/blob/master/Functions_EN.md)
-
-[Installation Guide](https://github.com/chinageology/GeoPython/blob/master/Installation_EN.md)
-
+[Installation Guide](https://github.com/chinageology/GeoPython/wiki/Installation)
 
 #GeoPython, 用于地质学日常研究的一站式跨平台解决方案
 
 [官方 BBS](http://bbs.geopython.com/)
 
+[功能列表](https://github.com/chinageology/GeoPython/wiki/%E5%8A%9F%E8%83%BD%E5%88%97%E8%A1%A8)。
+
 [下载链接](https://github.com/chinageology/GeoPython/wiki/Download)
 
-[开发记录](https://github.com/chinageology/GeoPython/blob/master/MileStones_CN.md)
+[开发记录](https://github.com/chinageology/GeoPython/wiki/%E5%BC%80%E5%8F%91%E8%AE%B0%E5%BD%95)
 
-[功能列表](https://github.com/chinageology/GeoPython/blob/master/Functions_CN.md)
-
-[安装指南](https://github.com/chinageology/GeoPython/blob/master/Installation_CN.md)
-
+[安装指南](https://github.com/chinageology/GeoPython/wiki/%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97)

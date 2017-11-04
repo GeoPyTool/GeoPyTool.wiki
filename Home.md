@@ -11,7 +11,9 @@ Category: Python
 
 
 [Milestones](https://github.com/chinageology/GeoPython/blob/master/MileStones_EN.md)
+
 [Functions](https://github.com/chinageology/GeoPython/wiki/Functions)
+
 [Installation Guide](https://github.com/chinageology/GeoPython/blob/master/Installation_EN.md)
 
 ## Introduction

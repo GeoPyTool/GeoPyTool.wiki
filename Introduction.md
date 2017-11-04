@@ -1,10 +1,3 @@
-
-[Milestones](https://github.com/chinageology/GeoPython/blob/master/MileStones_EN.md)
-
-[Functions](https://github.com/chinageology/GeoPython/wiki/Functions)
-
-[Installation Guide](https://github.com/chinageology/GeoPython/blob/master/Installation_EN.md)
-
 ## Introduction
 
 
@@ -15,5 +8,5 @@ GeoPython is an application based on Python and designed as a solution for geolo
 
 It is a **free software**: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
-GeoPython contains both traditional routines and newly developed methods, which are shown in the table [here](https://github.com/chinageology/GeoPython/blob/master/Functions_EN.md).
+GeoPython contains both traditional routines and newly developed methods, which are shown in the table [here](https://github.com/chinageology/GeoPython/wiki/Functions).
 

@@ -6,6 +6,8 @@
 
 [Official BBS](http://bbs.geopython.com/)
 
+[Introduction](https://github.com/chinageology/GeoPython/wiki/Introduction)
+
 [Functions](https://github.com/chinageology/GeoPython/wiki/Functions)
 
 [Download](https://github.com/chinageology/GeoPython/wiki/Download)
@@ -17,6 +19,8 @@
 #GeoPython, 用于地质学日常研究的一站式跨平台解决方案
 
 [官方 BBS](http://bbs.geopython.com/)
+
+[简单介绍](https://github.com/chinageology/GeoPython/wiki/%E7%AE%80%E5%8D%95%E4%BB%8B%E7%BB%8D)
 
 [功能列表](https://github.com/chinageology/GeoPython/wiki/%E5%8A%9F%E8%83%BD%E5%88%97%E8%A1%A8)
 

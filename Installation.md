@@ -10,7 +10,7 @@ Packed up executable files are temporarily only provided for Windows and MacOS p
 
 
 
-[Click here to get Download links.](https://github.com/chinageology/GeoPython/blob/master/Download.md)
+[Click here to get Download links.](https://github.com/chinageology/GeoPython/wiki/Download)
 
 ### Mac APP
 

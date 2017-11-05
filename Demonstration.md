@@ -1,7 +1,7 @@
 ## Demonstration of the Functions
 
 
-##### Open and Import Data
+## Open and Import Data
 To start a plot or calculation, raw data file should be imported to GeoPython first.
 
 ![](https://raw.githubusercontent.com/chinageology/GeoPython/master/img/ImportData.png)
@@ -10,7 +10,7 @@ To start a plot or calculation, raw data file should be imported to GeoPython fi
 The Data file can be Xlsx/Xls or CSV.
 ![](https://raw.githubusercontent.com/chinageology/GeoPython/master/img/ChooseAndImport.png)
 
-##### Set Up Data
+## Set Up Data
 
 If there is no setting up information such as the Label/Color/Marker/Style/Alapha/Width, you need to click on the Set Up button to add these items and make modification by yourself.
 
@@ -19,30 +19,30 @@ If there is no setting up information such as the Label/Color/Marker/Style/Alaph
 ![](https://raw.githubusercontent.com/chinageology/GeoPython/master/img/SettingDataUp.png)
 
 
-##### Click the Function you need
+## Click the Function you need
 
 After setting up, you can just click to use the function you need.
 ![](https://raw.githubusercontent.com/chinageology/GeoPython/master/img/ClickOnTheFunction.png)
 
-##### TAS/REE/Trace Elements
+## TAS/REE/Trace Elements
 
 These functions are quite commonly used and the details are shown as the picture below.
 ![](https://raw.githubusercontent.com/chinageology/GeoPython/master/img/TAS-REE-Trace.png)
 
 
-##### Pearce Diagram
+## Pearce Diagram
 
 Pearce Diagram just use some trace elements and is also quite easy to know how to use.
 
 ![](https://raw.githubusercontent.com/chinageology/GeoPython/master/img/Pearce.png)
 
-##### Harker Diagram
+## Harker Diagram
 
 Harker Diagram is a little bit complicated. Both the X and Y items used for the picture can be selectable by the slider.
 
 ![](https://raw.githubusercontent.com/chinageology/GeoPython/master/img/Harker.png)
 
-##### QFL and QmFLt
+## QFL and QmFLt
 
 These two diagrams are very easy. But you must find the right data file used for them to import.
 ![](https://raw.githubusercontent.com/chinageology/GeoPython/master/img/ImportQFL.png)
@@ -51,7 +51,7 @@ Remind to set up data, then you can run these two functions.
 
 ![](https://raw.githubusercontent.com/chinageology/GeoPython/master/img/QFLandQmFLt.png)
 
-##### Stereographic Projection and Rose Map
+## Stereographic Projection and Rose Map
 
 Wulf or Schmidt Net can be chosen, and so is to use Lines or Points on the generated diagram.
 In the Rose Map function, all data in one data files can be treated as a single group of data to draw Rose Map, and can also be treated as seperated teams to compare the Rose Map from each other. The step of the Rose Map can be set by slider. And so does the items chosen to use in the Rose Map. Dip/Dip-Angle/Strike are all available.
@@ -60,14 +60,14 @@ Notice that the first Letters must be in UPPER case.
 
 ![](https://raw.githubusercontent.com/chinageology/GeoPython/master/img/StereoAndRose.png)
 
-##### Zircon Ce4/3 Ratio Calculation
+## Zircon Ce4/3 Ratio Calculation
 
 The data file used here is quite complicated. Please follow the guidance shown in the picture below.
 
 ![](https://raw.githubusercontent.com/chinageology/GeoPython/master/img/ZriconCeCalculation.png)
 
 
-##### Zircon and Rutile Thermometer
+## Zircon and Rutile Thermometer
 
 These two function are super easy. Notice the ASiO2 and ATiO2 here are the Activity of these two components.
 
@@ -76,7 +76,7 @@ These two function are super easy. Notice the ASiO2 and ATiO2 here are the Activ
 
 
 
-##### User Defined X-Y plot
+## User Defined X-Y plot
 
 This function allows users to load any picture from any articles as a base map to plot on.
 

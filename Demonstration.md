@@ -12,7 +12,7 @@ The Data file can be Xlsx/Xls or CSV.
 
 ## Set Up Data
 
-If there is no setting up information such as the Label/Color/Marker/Style/Alapha/Width, you need to click on the Set Up button to add these items and make modification by yourself.
+If there is no setting up information such as the Label/Color/Marker/Style/Alapha/Width, you need to click on the Set Format button to add these items and make modification by yourself.
 
 ![](https://raw.githubusercontent.com/chinageology/GeoPython/master/img/SetDataUp.png)
 

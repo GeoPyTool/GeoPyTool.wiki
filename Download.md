@@ -14,4 +14,4 @@
 # GeoPython app for macOS:
 [Baidu Download 百度网盘](http://pan.baidu.com/s/1o8ec3B8)
 
-[Googel Drive](https://drive.google.com/open?id=1FYiGJsa342fT2ePqR-3bLzz8D3sbw7iI)
+[Google Drive](https://drive.google.com/open?id=1FYiGJsa342fT2ePqR-3bLzz8D3sbw7iI)

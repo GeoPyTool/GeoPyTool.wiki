@@ -5,12 +5,6 @@
 ##### email: cycleuser@cycleuser.org
 ##### Copyright 2017 cycleuser
 
-# Please read The Wiki here:
->#  详细文档请访问下面的链接：
-
-# https://github.com/chinageology/GeoPython/wiki
-
-
 #### IF you want to run GeoPython, just take a look at the [Installation Document](http://doc.geopython.com/03%20Installation/).DO NOT Download this repo and try to run directly, because that is not how it works!!!!!
 
 

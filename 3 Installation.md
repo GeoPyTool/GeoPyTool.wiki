@@ -1,3 +1,8 @@
+Title: Installation
+Date: 2017-11-15 0:00
+Category: Doc
+Tags: Doc,English,Chinese
+
 ## Installation
 
 GeoPython can be used as a module inside Python, and can also run as a standalone application.
@@ -115,6 +120,7 @@ pip install scipy
 pip install scikit-learn
 pip install sympy
 pip install requests
+pip install pyqtgraph
 ```
 
 After the installation of those packages above, you can use this similar command also in the **terminal** to install the GeoPython.
